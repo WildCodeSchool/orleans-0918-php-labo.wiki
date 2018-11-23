@@ -1,15 +1,15 @@
 ### Les plus:
 
-_Réussite de l'initialisation du projet.
-_Réactivité pour répondre aux attentes de la cliente.
+*Réussite de l'initialisation du projet.
+*Réactivité pour répondre aux attentes de la cliente.
 
 ## Les moins:
 
-_Problèmes de dépendance entre les US.
-_Retard sur les deux quêtes SCSS et le Webpack.
+*Problèmes de dépendance entre les US.
+*Retard sur les deux quêtes SCSS et le Webpack.
 
 ## Action d'amélioration:
 
-_Mieux gérer les dépendances entre les US.
+*Mieux gérer les dépendances entre les US.
 
 
