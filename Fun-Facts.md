@@ -2,7 +2,7 @@
 
 **Nombre de commits :** 115 Commits effectués soit 15 commits/personne/semaine en moyenne
 
-**Nombre d'issues crées : ** 59 Issues soit 5 issues/semaine/personne en moyenne
+**Nombre d'issues crées : **59 Issues soit 5 issues/semaine/personne en moyenne
 
 ## Exploit : 
 
