@@ -11,6 +11,6 @@
 
 ## Action d'amélioration:
 
-* Mieux preparer et donc mieux diriger le rendez-vous client pour etre plus efficasse.
+* Mieux preparer et donc mieux diriger le rendez-vous client pour etre plus efficace.
 
 
