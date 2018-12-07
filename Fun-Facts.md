@@ -11,3 +11,11 @@ Sprint Backlog du Sprint 2 :
 Backlog totalement clean et toutes les US de la semaine sont finies!!!!!!
 
 ![Backlog fini](http://image.noelshack.com/fichiers/2018/48/5/1543593729-backlogsprint2.png)
+
+
+### Sprint 3 : 
+
+19 PR pour 69 commits!
+2ème Sprint effectué à 100% du prévisionnel!
+
+
