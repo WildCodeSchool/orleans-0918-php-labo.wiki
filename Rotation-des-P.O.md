@@ -6,5 +6,5 @@ P.O semaine 2 (26/11 au 30/11): Nicolas
 P.O semaine 3 (03/12 au 07/12): Thierry  
 P.O semaine 4 (10/12 au 14/12): Florence  
 P.O semaine 5 (17/12 au 21/12) : Hélène  
-P.O semaine 6 (03/01 au 04/01): Florence  
+P.O semaine 6 (03/01 au 04/01): Hélène 
 P.O semaine 7 (07/01 au 11/01): Thierry  
